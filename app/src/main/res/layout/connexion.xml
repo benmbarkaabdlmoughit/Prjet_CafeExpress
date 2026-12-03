@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_page"
+    tools:context=".personaliserchoisiedeCafe">
+
+    <View
+        android:id="@+id/backgroundTitre"
+        android:layout_width="0dp"
+        android:layout_height="150dp"
+        android:background="@drawable/background_titre"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
+    <TextView
+        android:id="@+id/titre1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cafe"
+        android:textSize="@dimen/grande_titre"
+        android:textStyle="italic"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toTopOf="@+id/backgroundTitre"
+        app:layout_constraintStart_toStartOf="@+id/backgroundTitre"
+        app:layout_constraintEnd_toEndOf="@+id/backgroundTitre"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="90dp"/>
+
+    <TextView
+        android:id="@+id/titer2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="100dp"
+        android:text="Express"
+        android:textSize="@dimen/grande_titre"
+        android:textStyle="italic"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toStartOf="@+id/backgroundTitre"
+        app:layout_constraintTop_toBottomOf="@id/titre1"
+        app:layout_constraintEnd_toEndOf="@+id/backgroundTitre"
+        />
+
+    <TextView
+        android:id="@+id/beinvenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenue !"
+        android:textSize="30sp"
+        android:textStyle="italic"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/titer2"
+        android:layout_marginTop="30dp"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Connecte vous a votre compte"
+        android:textStyle="italic"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/beinvenu"/>
+
+    <EditText
+        android:id="@+id/ednom"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:hint="Nom d utilisateure"
+        android:background="@drawable/background_input"
+        app:layout_constraintTop_toBottomOf="@+id/text"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="50dp"
+        />
+
+    <EditText
+        android:id="@+id/edpassword"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:hint="Mot de pasee"
+        android:background="@drawable/background_input"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ednom"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/conecte"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/hauteur_bouton"
+        android:backgroundTint="@color/couleur_principale"
+        android:text="Se connecter"
+        android:textSize="@dimen/taille_texte"
+        app:layout_constraintTop_toBottomOf="@+id/edpassword"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"/>
+
+    <TextView
+        android:id="@+id/ou"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ou"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/conecte"/>
+
+    <Button
+        android:id="@+id/crecomt"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/hauteur_bouton"
+        android:text="Cree un compt"
+        android:backgroundTint="@color/couleur_secondaire"
+        android:textSize="@dimen/taille_texte"
+        android:textColor="@color/black"
+        app:layout_constraintTop_toBottomOf="@+id/ou"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/bliermodpass"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mot de passe oblie ?"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/crecomt"
+        android:layout_marginTop="20dp"/>
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,19 @@
+<resources>
+
+
+    <string name="app_name">Café Express</string>
+    <string name="titre_accueil">Bienvenue dans Café Express</string>
+    <string name="cafe">Café</string>
+    <string name="the">Thé</string>
+    <string name="croissant">Croissant</string>
+    <string name="commander">Commander</string>
+
+
+    <string name="action_settings" translatable="false">Settings</string>
+    <string name="first_fragment_label" translatable="false">First Fragment</string>
+    <string name="second_fragment_label" translatable="false">Second Fragment</string>
+    <string name="next" translatable="false">Next</string>
+    <string name="previous" translatable="false">Previous</string>
+    <string name="lorem_ipsum" translatable="false">Texte exemple</string>
+
+</resources>

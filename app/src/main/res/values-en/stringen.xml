@@ -1,0 +1,9 @@
+<resources>
+
+    <string name="app_name">Café Express</string>
+    <string name="titre_accueil">Welcome to Café Express</string>
+    <string name="cafe">Coffee</string>
+    <string name="the">Tea</string>
+    <string name="croissant">Croissant</string>
+    <string name="commander">Order</string>
+</resources>

@@ -1,0 +1,13 @@
+<resources>
+
+    <dimen name="hauteur_bouton">64dp</dimen>
+    <dimen name="taille_titre">30sp</dimen>
+    <dimen name="taille_texte">25sp</dimen>
+    <dimen name="marge">16dp</dimen>
+    <dimen name="padding">12dp</dimen>
+    <dimen name="taille_image">100dp</dimen>
+    <dimen name="petit_titre">20sp</dimen>
+    <dimen name="grande_titre">50sp</dimen>
+ccccccc
+
+</resources>

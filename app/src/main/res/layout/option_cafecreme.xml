@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Type de crème"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginStart="15dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgTypeCreme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/cremeNormale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Normale"/>
+
+        <RadioButton
+            android:id="@+id/cremeLegere"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Légère"/>
+
+        <RadioButton
+            android:id="@+id/cremeChantilly"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chantilly"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quantité de crème"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginStart="15dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgQuantiteCreme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/cremePeu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Peu"/>
+
+        <RadioButton
+            android:id="@+id/cremeQuantiteNormale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Normale"/>
+
+        <RadioButton
+            android:id="@+id/cremeBeaucoup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Beaucoup"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Suppléments"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+    <CheckBox
+        android:id="@+id/chkCremeChocolat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chocolat (+2 DH)"/>
+
+    <CheckBox
+        android:id="@+id/chkCremeCannelle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cannelle (+1 DH)"/>
+
+    <CheckBox
+        android:id="@+id/chkCremeCaramel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Caramel (+3 DH)"/>
+
+</LinearLayout>
